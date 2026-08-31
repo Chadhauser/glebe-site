@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Public rights period calculator for parish councils — Glebe Assurance</title>
+<meta name="description" content="Free calculator. Enter the first day of your period for the exercise of public rights and check it runs for thirty working days, includes the first ten working days of July, and has the notice published in time.">
+<link rel="canonical" href="https://glebeassurance.co.uk/public-rights">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Barlow:wght@400;500;600&family=Azeret+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#14171A;--board:#12325A;--board-deep:#0C2444;--paper:#E9EAE6;--card:#FFFFFF;--brass:#C4122F;--rule:#BFC4BC;--slate:#5C6470;--alert:#C4122F;--ok:#12325A}
+  *{box-sizing:border-box;margin:0;padding:0;border-radius:0}
+  body{background:var(--paper);color:var(--ink);font-family:'Barlow',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:0 26px}
+  a{color:var(--board)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+  header{background:var(--board);color:#fff}
+  .mast{display:flex;align-items:center;justify-content:space-between;padding:0 26px;max-width:680px;margin:0 auto;min-height:62px}
+  .mark{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+  .mark::before{content:'';width:22px;height:22px;background:var(--brass);flex:none}
+  .mark strong{font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 112,'wght' 700;text-transform:uppercase;font-size:19px;letter-spacing:.04em}
+  .mast small{font-family:'Azeret Mono',monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+  .intro{padding:52px 0 30px}
+  .eyebrow{font-family:'Azeret Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin-bottom:16px}
+  h1{font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 118,'wght' 700;text-transform:uppercase;font-size:clamp(29px,5vw,42px);line-height:1.12;letter-spacing:-.015em}
+  .intro p{margin-top:18px;color:var(--slate);max-width:56ch}
+  .q{background:var(--card);border:2px solid var(--ink);padding:26px 24px;margin-bottom:16px}
+  .q .num{font-family:'Azeret Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--brass);margin-bottom:9px}
+  .q label.qt{font-family:'Archivo',sans-serif;font-size:21px;font-weight:600;display:block;margin-bottom:6px;line-height:1.25}
+  .q .help{font-size:14.5px;color:var(--slate);margin-bottom:16px}
+  .money{display:flex;align-items:center;gap:10px;border:1px solid var(--rule);padding:12px 14px;background:var(--paper)}
+  .money input{border:0;background:transparent;font:inherit;font-family:'Azeret Mono',monospace;font-size:17px;width:100%;color:var(--ink)}
+  .btn{font-family:'Archivo',sans-serif;font-variation-settings:'wdth' 105,'wght' 600;letter-spacing:.06em;text-transform:uppercase;font-size:13.5px;padding:16px 28px;border:0;cursor:pointer;display:inline-block;text-decoration:none;transition:.15s}
+  .btn-solid{background:var(--board);color:#fff}.btn-solid:hover{background:var(--board-deep)}
+  .runrow{margin:8px 0 60px}
+  .result{display:none;margin:30px 0 60px}.result.on{display:block}
+  .verdict{border:1px solid var(--ink);background:var(--card);overflow:hidden}
+  .verdict .top{padding:26px 24px 22px;border-bottom:1px solid var(--rule)}
+  .verdict .kind{font-family:'Azeret Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--slate);margin-bottom:10px}
+  .verdict h2{font-family:'Archivo',sans-serif;font-size:clamp(24px,4.5vw,32px);font-weight:600;line-height:1.15}
+  .verdict h2.bad{color:var(--alert)}.verdict h2.good{color:var(--ok)}
+  .verdict .sub{margin-top:12px;font-size:16px}
+  .rows{padding:6px 24px 22px}
+  .row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px dotted var(--rule);font-size:15px}.row:last-child{border-bottom:0}
+  .row .k{color:var(--slate)}.row .v{font-family:'Azeret Mono',monospace;text-align:right;font-size:14px}
+  .note{margin-top:16px;border-left:3px solid var(--brass);padding:12px 0 12px 16px;font-size:14.5px}
+  .caveats{margin-top:22px;font-size:14px;color:var(--slate)}.caveats li{margin:8px 0 0 18px}
+  .cta{margin-top:26px;background:var(--ink);color:var(--paper);padding:26px 24px}
+  .cta h3{font-family:'Archivo',sans-serif;font-size:22px;font-weight:600;margin-bottom:8px}
+  .cta p{color:rgba(244,245,241,.78);font-size:15px;max-width:50ch}
+  .cta .btn{margin-top:16px;background:var(--brass);color:#fff}
+  footer{border-top:1px solid var(--rule);padding:26px 0 46px;font-size:13px;color:var(--slate)}footer p{max-width:70ch}
+</style>
+</head>
+<body>
+<header><div class="mast"><a class="mark" href="/"><strong>Glebe Assurance</strong></a><small>Public rights calculator</small></div></header>
+
+<section class="intro wrap">
+  <div class="eyebrow">Free · One date · No sign-up</div>
+  <h1>Is your public rights period compliant?</h1>
+  <p>Thirty working days, and the period must include the first ten working days of July. Enter the day you intend the period to begin and this checks the end date, the July rule, and when the notice has to be published.</p>
+</section>
+
+<section class="wrap">
+  <div class="q">
+    <div class="num">Question 1</div>
+    <label class="qt" for="start">First day of the period for the exercise of public rights</label>
+    <div class="help">The date the notice says inspection begins. For a year ending 31 March, this is normally a date in June.</div>
+    <div class="money"><input id="start" type="date" aria-label="First day of the period"></div>
+  </div>
+  <div class="runrow"><button class="btn btn-solid" onclick="run()">Check the period</button></div>
+</section>
+
+<section class="wrap result" id="result" aria-live="polite">
+  <div class="verdict">
+    <div class="top"><div class="kind">What the regulations require</div><h2 id="vtitle"></h2><p class="sub" id="vsub"></p></div>
+    <div class="rows" id="vrows"></div>
+  </div>
+  <div id="vnote"></div>
+  <ul class="caveats">
+    <li>Working days are Monday to Friday excluding bank holidays in England. Bank holidays for 2026 and 2027 are built in; check your notice against the published list for other years.</li>
+    <li>The notice must be published before the period begins and must state the dates. Publishing it the day before is lawful; publishing it the same day is not. Give yourself margin.</li>
+    <li>The conclusion of audit notice, and the AGAR sections, must then be published by 30 September and kept available for five years.</li>
+  </ul>
+  <div class="cta">
+    <h3>Want the whole AGAR sequence checked?</h3>
+    <p>Approval order, public rights, publication — the timetable is where councils get caught, not the numbers. Our internal audit covers it, fixed fee, agreed before we start.</p>
+    <a class="btn" id="cbtn" href="mailto:hello@glebeassurance.co.uk?subject=Internal%20audit%20enquiry">Ask for a fixed fee</a>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <p>This tool applies regulation 15 of the Accounts and Audit Regulations 2015 as it applies to smaller authorities in England: a single period of 30 working days which must include the first ten working days of July, with notice published before it begins. It is general guidance, not advice on any particular council's timetable.</p>
+  <p style="margin-top:12px">Glebe Assurance is a trading name of <strong>Insight Professional Partners Ltd</strong>, a company registered in England &amp; Wales, led by a chartered management accountant (ACMA CGMA) and CIMA Member in Practice.</p>
+</div></footer>
+
+<script>
+const BH = new Set(['2026-01-01','2026-04-03','2026-04-06','2026-05-04','2026-05-25','2026-08-31','2026-12-25','2026-12-28',
+                    '2027-01-01','2027-03-26','2027-03-29','2027-05-03','2027-05-31','2027-08-30','2027-12-27','2027-12-28']);
+const iso = d => d.toISOString().slice(0,10);
+const isWD = d => { const w=d.getUTCDay(); return w!==0 && w!==6 && !BH.has(iso(d)); };
+const addDays = (d,n) => new Date(d.getTime()+n*86400000);
+const fmt = d => d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+
+function workingDays(start, n){ // returns array of the first n working days on/after start
+  const out=[]; let d=new Date(start);
+  while(out.length<n){ if(isWD(d)) out.push(new Date(d)); d=addDays(d,1); }
+  return out;
+}
+function prevWD(d){ let x=addDays(d,-1); while(!isWD(x)) x=addDays(x,-1); return x; }
+
+function run(){
+  const v=document.getElementById('start').value;
+  if(!v){ alert('Enter the first day of the period.'); return; }
+  const start=new Date(v+'T00:00:00Z');
+  if(!isWD(start)){ alert('The period must begin on a working day. '+fmt(start)+' is not one.'); return; }
+  const days=workingDays(start,30);
+  const end=days[29];
+  const year = start.getUTCMonth()<=6 ? start.getUTCFullYear() : start.getUTCFullYear()+1;
+  const july10=workingDays(new Date(Date.UTC(year,6,1)),10);
+  const j1=july10[0], j10=july10[9];
+  const includes = start<=j1 && end>=j10;
+  const noticeBy=prevWD(start);
+  const latestStart=(()=>{ // latest start such that end >= j10: walk back from j1
+    let s=new Date(j1); return s; })();
+  const rows=[
+    ['Period begins', fmt(start)],
+    ['Period ends (30th working day)', fmt(end)],
+    ['First ten working days of July '+year, fmt(j1)+' – '+fmt(j10)],
+    ['Notice must be published by', fmt(noticeBy)+' at the latest'],
+    ['Latest lawful start date', fmt(latestStart)]
+  ];
+  const t=document.getElementById('vtitle'), s=document.getElementById('vsub'), n=document.getElementById('vnote');
+  if(includes){
+    t.textContent='Compliant'; t.className='good';
+    s.textContent='Thirty working days, and the period includes the first ten working days of July. Publish the notice on or before '+fmt(noticeBy)+' and this part of the AGAR is safe.';
+    n.innerHTML='';
+  } else {
+    t.textContent='Not compliant'; t.className='bad';
+    s.textContent= start>j1 ? 'The period starts after the first working day of July, so it cannot include all of the first ten working days. This is a reportable matter for the external auditor.' : 'The period ends before the tenth working day of July. It must run to at least '+fmt(j10)+'.';
+    n.innerHTML='<div class="note"><b>Fix:</b> begin the period on or before '+fmt(latestStart)+'. The earliest sensible start is once Section 1 and Section 2 have been approved — in that order — at a council meeting.</div>';
+  }
+  document.getElementById('vrows').innerHTML=rows.map(r=>`<div class="row"><span class="k">${r[0]}</span><span class="v">${r[1]}</span></div>`).join('');
+  const r=document.getElementById('result'); r.classList.add('on'); r.scrollIntoView({behavior:'smooth',block:'start'});
+}
+</script>
+</body>
+</html>
