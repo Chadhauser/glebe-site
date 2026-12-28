@@ -1,4 +1,11 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/charity-check",
+      "destination": "https://insightprofessionalpartners.com/charity-examination-checker/",
+      "permanent": true
+    }
+  ]
 }

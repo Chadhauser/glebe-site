@@ -1,12 +1,12 @@
 # Glebe Assurance — glebeassurance.co.uk
 
-Internal audit for parish and town councils. Independent examination of charity accounts.
-A service of Insight Professional Partners Ltd.
+Internal audit for parish and town councils only. A trading name of Edwards Bros (Spaldwick) Ltd (Peter, 28 Dec 2026).
+Charity examinations moved to insightprofessionalpartners.com the same day.
 
 Static site, no build step.
 
 - `index.html` — homepage
-- `charity-check.html` — audit vs independent examination threshold checker, served at `/charity-check`
+- `/charity-check` redirects to insightprofessionalpartners.com/charity-examination-checker/
 
 ## Deploy
 1. Vercel → Add New → Project → Import `Chadhauser/glebe-site` → Deploy (Framework: Other, no build command)
@@ -18,9 +18,5 @@ Static site, no build step.
 | A | @ | 216.198.79.1 |
 | CNAME | www | (value shown in Vercel) |
 
-## Still to build
-- `/public-rights` — public rights period calculator (30 working days, must include first 10 working days of July)
-- `/exemption` — exemption eligibility checker (under £25k income AND expenditure, including loans, grants, CIL, VAT refunds)
-
 ## Contact address
-`hello@glebeassurance.co.uk` is referenced throughout. Mailbox needs creating before the site goes live or enquiries go nowhere.
+`peter@edwardsbros.co.uk`. The old `hello@` address had no mailbox we could find.
